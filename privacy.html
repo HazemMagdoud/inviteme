@@ -97,7 +97,7 @@
     <header class="masthead">
       <p class="brand">InviteMe — Somag</p>
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 13 septembre 2026</p>
+      <p class="updated">Dernière mise à jour : 26 novembre 2026</p>
     </header>
 
     <p class="lead">
@@ -140,9 +140,11 @@
       <li><strong>Nom</strong> et <strong>adresse e-mail</strong>, plus la date de création du
         compte, et une photo de profil si vous en ajoutez une. Finalité : identifier votre compte
         et rattacher vos invitations à celui-ci.</li>
-      <li><strong>Mot de passe</strong> : il ne quitte jamais votre appareil. Seule une empreinte
-        est conservée localement, dans la mémoire de l'application, pour vous reconnecter. Il
-        n'est ni transmis ni stocké sur nos serveurs.</li>
+      <li><strong>Mot de passe</strong> : il est transmis de façon chiffrée (HTTPS) à notre
+        serveur au moment de la connexion, puis aussitôt transformé en une empreinte
+        irréversible (scrypt, avec un sel propre à chaque compte). Seule cette empreinte est
+        conservée : personne, y compris nous, ne peut retrouver votre mot de passe à partir
+        d'elle. Il n'est jamais enregistré sur votre appareil.</li>
     </ul>
 
     <h3>2.2 Contenu de vos invitations</h3>
@@ -188,17 +190,26 @@
       pas de savoir qui a ouvert le lien.
     </p>
 
-    <h3>2.5 Données publicitaires</h3>
+    <h3>2.5 Vos avis</h3>
+    <ul>
+      <li>Si vous utilisez <strong>« Donner mon avis »</strong> : la note choisie, votre message, la
+        version de l'application, la langue, la date et l'identifiant de votre compte.</li>
+    </ul>
+    <p>
+      Finalité : comprendre ce qui fonctionne ou non et améliorer l'application. Ces avis ne sont
+      lus que par notre équipe et sont supprimés avec votre compte.
+    </p>
+
+    <h3>2.6 Données publicitaires</h3>
     <p>
       Voir la section 4. Elles sont collectées par Google AdMob dans l'application Android, jamais
       sur la page d'invitation.
     </p>
 
-    <h3>2.6 Données conservées sur votre appareil</h3>
+    <h3>2.7 Données conservées sur votre appareil</h3>
     <ul>
-      <li>votre session (identifiant de compte), vos identifiants de connexion sous forme
-        d'empreinte, la langue choisie, le thème clair ou sombre, et le fait que l'introduction a
-        déjà été vue ;</li>
+      <li>votre session (identifiant de compte), la langue choisie, le thème clair ou sombre, et
+        le fait que l'introduction a déjà été vue ;</li>
       <li>si l'application est utilisée sans serveur (mode hors ligne), vos invitations restent
         alors uniquement dans la mémoire de l'application, sur votre appareil.</li>
     </ul>
@@ -361,7 +372,8 @@
       <li>toutes les invitations que vous avez créées, y compris les brouillons ;</li>
       <li>les réponses de vos invités et leurs éventuels messages ;</li>
       <li>les photos que vous aviez ajoutées, effacées de notre stockage de fichiers ;</li>
-      <li>les compteurs d'ouverture associés à vos invitations.</li>
+      <li>les compteurs d'ouverture associés à vos invitations ;</li>
+      <li>les avis que vous avez envoyés depuis l'application.</li>
     </ul>
     <p>
       Les liens publics de vos invitations cessent aussitôt de fonctionner. Aucune copie n'est
