@@ -1,0 +1,1 @@
+import {al as P,e as en,aH as o}from'./main-QDMFHICA.js';var m=(()=>{let t=class t{constructor(){this.version=en(""),o.getInfo().then(o=>this.version.set(`${o.version} (${o.build})`)).catch(()=>{});}};t.\u0275fac=function(s){return new(s||t)},t.\u0275prov=P({token:t,factory:t.\u0275fac,providedIn:"root"});let e=t;return e})();export{m};

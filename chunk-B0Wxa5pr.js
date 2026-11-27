@@ -1,0 +1,1 @@
+import {A as e$1}from'./main-QDMFHICA.js';var e=e$1.publicBaseUrl.replace(/\/$/,""),o=`${e}/privacy.html`,c=`${e}/terms.html`;export{c,o};
